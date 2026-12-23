@@ -1,9 +1,10 @@
 {
-  "name": "immediately-run-app",
+  "name": "translate-demo",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "immediately.run": {
+    "requests": { "llm:chat": {} },
     "$schema": "https://immediately.run/immediately-run-config.schema.json"
   },
   "scripts": {
@@ -14,6 +15,7 @@
   },
   "dependencies": {
     "@immediately-run/sdk": "0.99.1",
+    "lucide-react": "1.96.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.5"
   },
