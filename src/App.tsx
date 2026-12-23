@@ -75,3 +75,4 @@ export default function App() {
     <svg className="waves" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="wave"><stop stopColor="var(--accent-pink)"/><stop offset="1" stopColor="var(--accent-violet)"/></linearGradient></defs>{Array.from({length:36},(_,i)=><path key={i} d={`M-10 ${35+i*5} C330 ${-70+i*11} 430 ${330-i*4} 790 ${165+i*2} S1210 ${-60+i*10} 1450 ${100+i*3}`} fill="none" stroke="url(#wave)"/>)}</svg>
   </main>
 }
+
